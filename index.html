@@ -79,6 +79,15 @@
   .logo-proy svg{display:block;width:100%;height:auto}
   
 
+  .viaje{display:grid;grid-template-columns:1fr 2fr;gap:40px;align-items:start;padding:28px 0;border-bottom:1px solid #d8d8cc}
+  .viaje:last-child{border-bottom:0}
+  .viaje-txt h3{font-size:30px;margin:6px 0 12px}
+  .etiqueta{display:inline-block;background:var(--verde);color:#f2f2ea;font:600 12px 'Montserrat',sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+  .galeria{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .galeria figure{margin:0}
+  .galeria img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;height:auto}
+  .galeria figcaption{font-size:12px;color:#6b6b63;margin-top:6px}
+  .galeria figcaption a{color:inherit}
   form{display:grid;gap:16px;max-width:620px}
   label{font-weight:600;font-size:15px;display:grid;gap:6px}
   input,textarea{font:inherit;padding:12px 14px;border:1px solid #b9bcad;border-radius:10px;background:#fff}
@@ -102,7 +111,8 @@
     .menu-btn{display:block}
     .intro,.bloque,.bloque.inverso,.contacto{grid-template-columns:1fr;gap:28px}
     .bloque.inverso .texto{grid-column:auto}
-    .tarjetas,.rejilla{grid-template-columns:1fr}
+    .tarjetas,.rejilla,.viaje{grid-template-columns:1fr}
+    .viaje{gap:18px}
     .tarjeta{min-height:0;padding-bottom:36px}
     .intro .foto{max-width:none}
   }
@@ -200,12 +210,31 @@
   <section id="experiencias" class="seccion">
     <div class="wrap">
       <h2>Experiencias</h2>
-      <p class="lead">Viajes, visitas y encuentros que nos han hecho crecer.</p>
-      <div class="rejilla">
-        <article class="item"><div class="foto">Foto del viaje</div><div class="txt"><h3>Destino 1</h3><p>Qué visitasteis, a quién conocisteis y qué os llevasteis de vuelta.</p></div></article>
-        <article class="item"><div class="foto">Foto del viaje</div><div class="txt"><h3>Destino 2</h3><p>Qué visitasteis, a quién conocisteis y qué os llevasteis de vuelta.</p></div></article>
-        <article class="item"><div class="foto">Foto del viaje</div><div class="txt"><h3>Destino 3</h3><p>Qué visitasteis, a quién conocisteis y qué os llevasteis de vuelta.</p></div></article>
-      </div>
+      <p class="lead">Nuestras Learning Journeys: viajes para aprender de cerca cómo trabajan otras personas, empresas y comunidades, y volver con ideas nuevas para nuestros proyectos.</p>
+
+      <article class="viaje">
+        <div class="viaje-txt">
+          <span class="etiqueta">Learning Journey</span>
+          <h3>Berlín</h3>
+          <p>En Berlín descubrimos una ciudad que se reinventa constantemente: startups, espacios creativos y proyectos sociales y sostenibles que nos inspiraron a pensar en grande desde lo local.</p>
+        </div>
+        <div class="galeria">
+          <figure><img src="img/berlin-brandenburger-tor.jpg" alt="Puerta de Brandeburgo" loading="lazy" width="1280" height="853"><figcaption>Puerta de Brandeburgo · Foto: <a href="https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg" target="_blank" rel="noopener">Thomas Wolf</a>, CC BY-SA 3.0</figcaption></figure>
+          <figure><img src="img/berlin-fernsehturm.jpg" alt="Torre de Televisión de Berlín" loading="lazy" width="1280" height="853"><figcaption>Torre de Televisión de Berlín · Foto: <a href="https://commons.wikimedia.org/wiki/File:Fernsehturm,_Berl%C3%ADn,_Alemania,_2016-04-21,_DD_40-42_HDR.jpg" target="_blank" rel="noopener">Diego Delso</a>, CC BY-SA 4.0</figcaption></figure>
+        </div>
+      </article>
+
+      <article class="viaje">
+        <div class="viaje-txt">
+          <span class="etiqueta">Learning Journey</span>
+          <h3>Nueva York</h3>
+          <p>En Nueva York vivimos el ritmo de una de las ciudades más dinámicas del mundo. Conocimos empresas, emprendedores e iniciativas que nos enseñaron nuevas formas de innovar, comunicar y conectar con las personas.</p>
+        </div>
+        <div class="galeria">
+          <figure><img src="img/nueva-york-brooklyn-bridge.jpg" alt="Puente de Brooklyn y Lower Manhattan" loading="lazy" width="1280" height="853"><figcaption>Puente de Brooklyn y Lower Manhattan · Foto: <a href="https://commons.wikimedia.org/wiki/File:Lower_Manhattan_skyline_from_under_the_Brooklyn_Bridge_deck,_New_York_City.jpg" target="_blank" rel="noopener">Christian David</a>, CC BY-SA 4.0</figcaption></figure>
+          <figure><img src="img/nueva-york-skyline.jpg" alt="Skyline de Manhattan" loading="lazy" width="1280" height="853"><figcaption>Skyline de Manhattan · Foto: <a href="https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Brooklyn_May_2015_panorama.jpg" target="_blank" rel="noopener">King of Hearts</a>, CC BY-SA 3.0</figcaption></figure>
+        </div>
+      </article>
     </div>
   </section>
 
