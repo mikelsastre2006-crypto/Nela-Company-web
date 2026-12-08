@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidad · Nela Company</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%23000%22/%3E%3Ctext x=%2232%22 y=%2248%22 font-family=%22Georgia,serif%22 font-style=%22italic%22 font-size=%2246%22 fill=%22%23efe9e1%22 text-anchor=%22middle%22%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Montserrat:wght@300;500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --negro:#000;
+    --crema:#edede3;
+    --verde:#32523b;
+    --verde-osc:#263f2d;
+    --texto:#1d1d1b;
+    --titulo:#16202e;
+    --pie:#f7f7f5;
+    --enlace:#1f5fa8;
+    --radio:28px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:'Source Sans 3',sans-serif;font-size:17px;line-height:1.65;color:var(--texto);background:var(--crema)}
+  h1,h2,h3{font-family:'Montserrat',sans-serif;color:var(--titulo);margin:0 0 .6em;line-height:1.2}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+  /* Cabecera */
+  header{background:var(--negro);color:#fff;position:sticky;top:0;z-index:10}
+  .barra{display:flex;align-items:center;justify-content:space-between;height:80px}
+  .logo{display:flex;align-items:flex-end;text-decoration:none;color:#efe9e1;line-height:1}
+  .logo .n{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:50px;margin-right:-2px;position:relative;top:4px}
+  .logo .resto{display:flex;flex-direction:column;align-items:flex-start;padding-bottom:6px}
+  .logo .ela{font-family:'Montserrat',sans-serif;font-weight:300;font-size:17px;letter-spacing:.42em}
+  .logo .company{font-family:'Montserrat',sans-serif;font-weight:300;font-size:7.5px;letter-spacing:.62em;margin-top:4px;opacity:.8}
+  nav ul{list-style:none;display:flex;gap:34px;margin:0;padding:0}
+  nav a{text-decoration:none;font-size:16px;opacity:.92}
+  nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline;text-underline-offset:6px}
+  .idiomas{display:flex;gap:4px;margin-left:10px}
+  .idiomas button{background:none;border:1px solid transparent;color:#fff;font:600 13px 'Montserrat',sans-serif;padding:4px 8px;border-radius:999px;cursor:pointer;opacity:.75}
+  .idiomas button:hover{opacity:1}
+  .idiomas button[aria-pressed="true"]{border-color:#efe9e1;opacity:1}
+  html[lang="ko"] body{font-family:'Source Sans 3','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+  .menu-btn{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+
+  /* Huecos de foto */
+  .foto{background:linear-gradient(135deg,#c9cdbb,#a9b39c);border-radius:14px;display:flex;align-items:center;justify-content:center;color:#3c4a3a;font-family:'Montserrat',sans-serif;font-weight:600;font-size:15px;text-align:center;padding:20px;overflow:hidden}
+  .foto img{width:100%;height:100%;object-fit:cover}
+
+  /* Inicio */
+  .intro{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:start;padding:18px 0 20px}
+  .intro h1{font-size:40px;font-weight:600;margin-top:18px}
+  .intro p{font-size:15px;text-align:justify;max-width:600px}
+  .intro .foto{aspect-ratio:10/7;max-width:420px}
+
+  /* Tarjetas */
+  .tarjetas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:0 24px 70px;max-width:1160px;margin:0 auto}
+  .tarjeta{background:var(--verde);color:#f2f2ea;border-radius:var(--radio);padding:34px 28px 44px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;min-height:240px}
+  .tarjeta h2{color:#f2f2ea;font-size:40px;font-weight:600;letter-spacing:.02em;margin-bottom:22px}
+  .tarjeta p{margin:0;font-size:21px;line-height:1.5}
+
+  /* Bloques */
+  .bloque{display:grid;grid-template-columns:1fr 1.3fr;gap:80px;align-items:start;padding:30px 0 90px}
+  .bloque h3{font-size:32px;font-weight:600}
+  .bloque p{text-align:justify;max-width:390px}
+  .bloque .foto{aspect-ratio:4/3;max-width:552px;border-radius:0}
+  .bloque.inverso{grid-template-columns:1fr 1fr}
+  .bloque.inverso .texto{grid-column:2}
+
+  /* Secciones internas */
+  .seccion{padding:80px 0;border-top:1px solid #d8d8cc}
+  .seccion > .wrap > h2{font-size:34px;margin-bottom:12px}
+  .seccion .lead{max-width:720px;margin-bottom:36px}
+  .rejilla{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .item{background:#f6f6ef;border-radius:20px;overflow:hidden}
+  .item .foto{aspect-ratio:4/3;border-radius:0}
+  .item div.txt{padding:20px 22px 24px}
+  .item h3{font-size:19px;margin-bottom:8px}
+  .item p{margin:0;font-size:16px}
+  .logo-proy{background:#fff;height:240px;display:flex;align-items:center;justify-content:center}
+  .logo-proy img{height:240px;width:240px;object-fit:contain}
+  .sin-logo{font:700 30px 'Montserrat',sans-serif;color:#8a4f2c}
+  
+
+  .viaje{display:grid;grid-template-columns:1fr 2fr;gap:40px;align-items:start;padding:28px 0;border-bottom:1px solid #d8d8cc}
+  .viaje:last-child{border-bottom:0}
+  .viaje-txt h3{font-size:30px;margin:6px 0 12px}
+  .etiqueta{display:inline-block;background:var(--verde);color:#f2f2ea;font:600 12px 'Montserrat',sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+  .galeria{display:block}
+  .galeria figure{margin:0}
+  .galeria img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;height:auto}
+  .galeria figcaption{font-size:12px;color:#6b6b63;margin-top:6px}
+  .galeria figcaption a{color:inherit}
+  form{display:grid;gap:16px;max-width:620px}
+  label{font-weight:600;font-size:15px;display:grid;gap:6px}
+  input,textarea{font:inherit;padding:12px 14px;border:1px solid #b9bcad;border-radius:10px;background:#fff}
+  input:focus,textarea:focus{outline:2px solid var(--verde);outline-offset:1px}
+  button.enviar{justify-self:start;background:var(--verde);color:#fff;border:0;border-radius:999px;padding:13px 30px;font:600 16px 'Montserrat',sans-serif;cursor:pointer}
+  button.enviar:hover{background:var(--verde-osc)}
+  .contacto{display:grid;grid-template-columns:1.3fr 1fr;gap:60px}
+  .datos p{margin:0 0 10px}
+
+  /* Pie */
+  footer{background:var(--pie);border-top:1px solid #e2e2dc;padding:46px 0 50px;text-align:center}
+  footer ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin:0;padding:0}
+  footer a{color:var(--enlace);text-decoration:none}
+  footer a:hover{text-decoration:underline}
+  footer small{display:block;margin-top:14px;color:#777}
+
+  @media (max-width:900px){
+    nav ul{display:none;position:absolute;top:80px;left:0;right:0;background:#000;flex-direction:column;gap:0;padding:8px 24px 18px}
+    nav ul.abierto{display:flex}
+    nav li a{display:block;padding:12px 0}
+    .idiomas{margin:8px 0 0}
+    .menu-btn{display:block}
+    .intro,.bloque,.bloque.inverso,.contacto{grid-template-columns:1fr;gap:28px}
+    .bloque.inverso .texto{grid-column:auto}
+    .tarjetas,.rejilla,.viaje{grid-template-columns:1fr}
+    .viaje{gap:18px}
+    .tarjeta{min-height:0;padding-bottom:36px}
+    .intro .foto{max-width:none}
+  }
+</style>
+<style>.legal{padding:60px 0 80px}.legal .wrap{max-width:860px}.legal h1{font-size:38px;margin-bottom:28px}.legal h2{font-size:22px;margin:34px 0 10px}.legal ul{padding-left:22px}.legal li{margin:4px 0}.legal p{margin:0 0 12px}</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap barra">
+    <a class="logo" href="index.html#inicio" aria-label="Nela Company, inicio"><span class="n">N</span><span class="resto"><span class="ela">ELA</span><span class="company">COMPANY</span></span></a>
+    <nav aria-label="Principal">
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú" data-i18n-aria="aria.menu">☰</button>
+      <ul id="menu">
+        <li><a href="index.html#inicio" data-i18n="nav.inicio">Inicio</a></li>
+        <li><a href="index.html#quienes-somos" data-i18n="nav.quienes">Quiénes Somos</a></li>
+        <li><a href="index.html#proyectos" data-i18n="nav.proyectos">Proyectos</a></li>
+        <li><a href="index.html#experiencias" data-i18n="nav.experiencias">Experiencias</a></li>
+        <li><a href="index.html#contacto" data-i18n="nav.contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="legal">
+  <div class="wrap">
+    <h1>Política de Privacidad</h1>
+    <h2>Identificación del responsable de los datos</h2>
+    <p>ASOCIACIÓN ESTUDIANTIL JUNIOR EMPRESA NELA (en adelante, NELA)<br>NIF: G75389866<br>Dirección: Calle Uribitarte 6, 48001, Bilbao<br>Contacto: <a href="mailto:nelacompany@gmail.com">nelacompany@gmail.com</a></p>
+    <h2>Responsable del tratamiento de los datos</h2>
+    <p>La presente Política de Privacidad se aplica a todos los datos personales proporcionados a NELA, así como a aquellas personas interesadas en las actividades y servicios que NELA ofrece a través de su página web u otros medios.</p>
+    <p>El objetivo es garantizar la transparencia explicando cómo tratamos los datos personales, cumpliendo con la normativa vigente de protección de datos.</p>
+    <h2>Finalidad y base jurídica</h2>
+    <p>NELA mantiene un Registro de Actividades de Tratamiento en el que se especifica cada uno de los tratamientos realizados como responsable.</p>
+    <p>Si deseas más información sobre este Registro, puedes ponerte en contacto con NELA utilizando los canales facilitados.</p>
+    <h2>Conservación de los datos</h2>
+    <p>NELA conservará los datos personales mientras dure la relación con la entidad. Posteriormente, los datos se conservarán conforme a la normativa aplicable de archivo y documentación. Cuando se ejerza un derecho, los datos serán eliminados según el derecho solicitado.</p>
+    <h2>Acceso y cesión de datos</h2>
+    <p>NELA podrá ceder datos personales a las Administraciones Públicas cuando así lo exija la ley.</p>
+    <h2>Derechos de las personas interesadas</h2>
+    <p>Puedes ejercer los siguientes derechos:</p>
+    <ul>
+      <li>Acceso: conocer qué datos se están tratando.</li>
+      <li>Rectificación: corregir datos incorrectos.</li>
+      <li>Supresión (derecho al olvido): eliminar tus datos personales cuando sea posible.</li>
+      <li>Limitación: limitar el tratamiento cuando se cuestione la exactitud, legalidad o necesidad de los datos.</li>
+      <li>Oposición: oponerte al tratamiento basado en interés legítimo, salvo que NELA tenga motivos legítimos imperiosos o deba defender reclamaciones.</li>
+      <li>Portabilidad: cuando el tratamiento se base en el consentimiento.</li>
+    </ul>
+    <p>Las solicitudes pueden enviarse gratuitamente a <a href="mailto:nelacompany@gmail.com">nelacompany@gmail.com</a></p>
+    <p>Asimismo, puedes retirar tu consentimiento en cualquier momento sin afectar a la legalidad del tratamiento previo. NELA podrá seguir tratando los datos en la medida permitida por la ley.</p>
+    <p>Igualmente, tienes derecho a presentar una reclamación ante la autoridad de control competente.</p>
+    <h2>Baja de comunicaciones comerciales</h2>
+    <p>Puedes revocar el consentimiento para recibir comunicaciones comerciales escribiendo a NELA a través de <a href="mailto:nelacompany@gmail.com">nelacompany@gmail.com</a> o haciendo clic en el enlace de baja incluido en los correos electrónicos.</p>
+    <h2>Medidas de seguridad</h2>
+    <p>NELA adopta las medidas técnicas y organizativas necesarias para garantizar la confidencialidad de los datos personales y evitar el acceso, modificación, pérdida o tratamiento no autorizado, cumpliendo con la normativa vigente.</p>
+    <h2>Enlaces externos</h2>
+    <p>La página web de NELA puede contener enlaces a sitios web que no son gestionados ni controlados por NELA. No nos responsabilizamos de su legalidad, fiabilidad ni prácticas de privacidad. Por favor, revisa sus políticas antes de proporcionar datos personales.</p>
+    <h2>Modificaciones de la Política de Privacidad</h2>
+    <p>NELA podrá modificar esta política conforme a la legislación vigente, notificándolo a las personas afectadas y solicitando consentimiento cuando sea necesario.</p>
+    <p>Última actualización: 8 de diciembre de 2026.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <ul>
+      <li><a href="politica-de-cookies.html">Política de Cookies</a></li>
+      <li><a href="politica-de-privacidad.html">Política de Privacidad</a></li>
+      <li><a href="aviso-legal.html">Aviso Legal</a></li>
+      <li><a href="index.html#contacto">Contacto</a></li>
+    </ul>
+    <small>© 2026 Nela Company</small>
+  </div>
+</footer>
+
+<script>
+  const btn=document.querySelector('.menu-btn'),menu=document.getElementById('menu');
+  btn.addEventListener('click',()=>{const a=menu.classList.toggle('abierto');btn.setAttribute('aria-expanded',a);});
+</script>
+</body>
+</html>
