@@ -233,19 +233,18 @@
       <div>
         <h2>Contacto</h2>
         <p class="lead">¿Tienes una idea o quieres colaborar con nosotros? Escríbenos.</p>
-        <form onsubmit="event.preventDefault();this.querySelector('.ok').hidden=false;this.reset();">
+        <form onsubmit="event.preventDefault();const f=this;location.href='mailto:nelacompany@gmail.com?subject='+encodeURIComponent('Contacto web: '+f.nombre.value)+'&body='+encodeURIComponent(f.mensaje.value+'\n\n'+f.nombre.value+' ('+f.email.value+')');f.querySelector('.ok').hidden=false;">
           <label>Nombre<input name="nombre" required autocomplete="name"></label>
           <label>Email<input name="email" type="email" required autocomplete="email"></label>
           <label>Mensaje<textarea name="mensaje" rows="5" required></textarea></label>
           <button class="enviar" type="submit">Enviar</button>
-          <p class="ok" hidden role="status">¡Gracias! (Este formulario es de muestra: conéctalo a tu email o servicio de formularios.)</p>
+          <p class="ok" hidden role="status">Se abrirá tu programa de correo con el mensaje listo para enviar.</p>
         </form>
       </div>
       <div class="datos">
         <h3>Nela Company</h3>
-        <p>Email: hola@tudominio.com</p>
-        <p>Ciudad, País</p>
-        <p>Instagram: @nelacompany</p>
+        <p>Email: <a href="mailto:nelacompany@gmail.com">nelacompany@gmail.com</a></p>
+        <p>Dirección: <a href="https://www.google.com/maps/search/?api=1&amp;query=Uribitarte+Kalea+6,+Bilbao" target="_blank" rel="noopener">Uribitarte Kalea 6, Bilbao</a></p>
       </div>
     </div>
   </section>
