@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nela Company</title>
+<meta name="description" content="Nela Company: jóvenes que convierten ideas en proyectos con impacto.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%23000%22/%3E%3Ctext x=%2232%22 y=%2248%22 font-family=%22Georgia,serif%22 font-style=%22italic%22 font-size=%2246%22 fill=%22%23efe9e1%22 text-anchor=%22middle%22%3EN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Montserrat:wght@300;500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --negro:#000;
+    --crema:#edede3;
+    --verde:#32523b;
+    --verde-osc:#263f2d;
+    --texto:#1d1d1b;
+    --titulo:#16202e;
+    --pie:#f7f7f5;
+    --enlace:#1f5fa8;
+    --radio:28px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:'Source Sans 3',sans-serif;font-size:17px;line-height:1.65;color:var(--texto);background:var(--crema)}
+  h1,h2,h3{font-family:'Montserrat',sans-serif;color:var(--titulo);margin:0 0 .6em;line-height:1.2}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+  /* Cabecera */
+  header{background:var(--negro);color:#fff;position:sticky;top:0;z-index:10}
+  .barra{display:flex;align-items:center;justify-content:space-between;height:80px}
+  .logo{display:flex;align-items:flex-end;text-decoration:none;color:#efe9e1;line-height:1}
+  .logo .n{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:50px;margin-right:-2px;position:relative;top:4px}
+  .logo .resto{display:flex;flex-direction:column;align-items:flex-start;padding-bottom:6px}
+  .logo .ela{font-family:'Montserrat',sans-serif;font-weight:300;font-size:17px;letter-spacing:.42em}
+  .logo .company{font-family:'Montserrat',sans-serif;font-weight:300;font-size:7.5px;letter-spacing:.62em;margin-top:4px;opacity:.8}
+  nav ul{list-style:none;display:flex;gap:34px;margin:0;padding:0}
+  nav a{text-decoration:none;font-size:16px;opacity:.92}
+  nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline;text-underline-offset:6px}
+  .menu-btn{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+
+  /* Huecos de foto */
+  .foto{background:linear-gradient(135deg,#c9cdbb,#a9b39c);border-radius:14px;display:flex;align-items:center;justify-content:center;color:#3c4a3a;font-family:'Montserrat',sans-serif;font-weight:600;font-size:15px;text-align:center;padding:20px;overflow:hidden}
+  .foto img{width:100%;height:100%;object-fit:cover}
+
+  /* Inicio */
+  .intro{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:start;padding:18px 0 20px}
+  .intro h1{font-size:40px;font-weight:600;margin-top:18px}
+  .intro p{font-size:15px;text-align:justify;max-width:600px}
+  .intro .foto{aspect-ratio:10/7;max-width:420px}
+
+  /* Tarjetas */
+  .tarjetas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:0 24px 70px;max-width:1160px;margin:0 auto}
+  .tarjeta{background:var(--verde);color:#f2f2ea;border-radius:var(--radio);padding:22px 22px 60px;text-align:center;min-height:450px}
+  .tarjeta h2{color:#f2f2ea;font-size:40px;font-weight:600;letter-spacing:.02em;margin-bottom:22px}
+  .tarjeta p{margin:0;font-size:17px}
+
+  /* Bloques */
+  .bloque{display:grid;grid-template-columns:1fr 1.3fr;gap:80px;align-items:start;padding:30px 0 90px}
+  .bloque h3{font-size:32px;font-weight:600}
+  .bloque p{text-align:justify;max-width:390px}
+  .bloque .foto{aspect-ratio:4/3;max-width:552px;border-radius:0}
+  .bloque.inverso{grid-template-columns:1fr 1fr}
+  .bloque.inverso .texto{grid-column:2}
+
+  /* Secciones internas */
+  .seccion{padding:80px 0;border-top:1px solid #d8d8cc}
+  .seccion > .wrap > h2{font-size:34px;margin-bottom:12px}
+  .seccion .lead{max-width:720px;margin-bottom:36px}
+  .rejilla{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .item{background:#f6f6ef;border-radius:20px;overflow:hidden}
+  .item .foto{aspect-ratio:4/3;border-radius:0}
+  .item div.txt{padding:20px 22px 24px}
+  .item h3{font-size:19px;margin-bottom:8px}
+  .item p{margin:0;font-size:16px}
+
+  form{display:grid;gap:16px;max-width:620px}
+  label{font-weight:600;font-size:15px;display:grid;gap:6px}
+  input,textarea{font:inherit;padding:12px 14px;border:1px solid #b9bcad;border-radius:10px;background:#fff}
+  input:focus,textarea:focus{outline:2px solid var(--verde);outline-offset:1px}
+  button.enviar{justify-self:start;background:var(--verde);color:#fff;border:0;border-radius:999px;padding:13px 30px;font:600 16px 'Montserrat',sans-serif;cursor:pointer}
+  button.enviar:hover{background:var(--verde-osc)}
+  .contacto{display:grid;grid-template-columns:1.3fr 1fr;gap:60px}
+  .datos p{margin:0 0 10px}
+
+  /* Pie */
+  footer{background:var(--pie);border-top:1px solid #e2e2dc;padding:46px 0 50px;text-align:center}
+  footer ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin:0;padding:0}
+  footer a{color:var(--enlace);text-decoration:none}
+  footer a:hover{text-decoration:underline}
+  footer small{display:block;margin-top:14px;color:#777}
+
+  @media (max-width:900px){
+    nav ul{display:none;position:absolute;top:80px;left:0;right:0;background:#000;flex-direction:column;gap:0;padding:8px 24px 18px}
+    nav ul.abierto{display:flex}
+    nav li a{display:block;padding:12px 0}
+    .menu-btn{display:block}
+    .intro,.bloque,.bloque.inverso,.contacto{grid-template-columns:1fr;gap:28px}
+    .bloque.inverso .texto{grid-column:auto}
+    .tarjetas,.rejilla{grid-template-columns:1fr}
+    .tarjeta{min-height:0;padding-bottom:36px}
+    .intro .foto{max-width:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap barra">
+    <a class="logo" href="#inicio" aria-label="Nela Company, inicio"><span class="n">N</span><span class="resto"><span class="ela">ELA</span><span class="company">COMPANY</span></span></a>
+    <nav aria-label="Principal">
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">☰</button>
+      <ul id="menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#quienes-somos">Quiénes Somos</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#experiencias">Experiencias</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="inicio">
+    <div class="wrap intro">
+      <div>
+        <h1>Nela Company</h1>
+        <p>En <strong>Nela</strong> creemos en lo que la gente joven puede construir cuando se le da espacio. Reunimos ideas, ganas y personas para levantar proyectos que mejoren nuestro entorno, aprendiendo sobre la marcha y trabajando siempre en equipo.</p>
+      </div>
+      <div class="foto">Tu foto aquí<br>(foto de grupo)</div>
+    </div>
+
+    <div class="tarjetas">
+      <article class="tarjeta">
+        <h2>MISIÓN</h2>
+        <p>Impulsar proyectos con sentido que respondan a necesidades reales de las personas y organizaciones con las que colaboramos, dejando algo mejor de lo que encontramos.<br>Y crecer con cada uno de ellos, porque cada reto es una oportunidad para aprender.</p>
+      </article>
+      <article class="tarjeta">
+        <h2>VISIÓN</h2>
+        <p>Ser un equipo de referencia por su forma de trabajar: abierta, flexible y capaz de reinventarse ante cada nuevo desafío.</p>
+      </article>
+      <article class="tarjeta">
+        <h2>VALORES</h2>
+        <p>Compromiso, honestidad y trabajo en equipo. Decimos lo que hacemos y hacemos lo que decimos, cuidamos a quienes trabajan con nosotros y nos apoyamos entre nosotros.<br>Son la base de todo lo que decidimos.</p>
+      </article>
+    </div>
+
+    <div class="wrap bloque">
+      <div class="texto">
+        <h3>Creamos proyectos…</h3>
+        <p>que salen de preguntarnos qué podemos aportar. Nos gusta juntar a gente distinta, poner ideas en común y convertirlas en iniciativas concretas que se noten en nuestro barrio, nuestra ciudad y más allá. Probamos, nos equivocamos, mejoramos y volvemos a empezar.</p>
+      </div>
+      <div class="foto">Tu foto aquí<br>(proyecto)</div>
+    </div>
+
+    <div class="wrap bloque inverso">
+      <div class="texto">
+        <h3>Exploramos…</h3>
+        <p>otros lugares para ver cómo trabajan quienes ya están cambiando las cosas. Cada viaje nos trae ideas nuevas, contactos y otra manera de mirar los problemas. Lo que aprendemos fuera lo traemos de vuelta para aplicarlo aquí, en nuestros propios proyectos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="quienes-somos" class="seccion">
+    <div class="wrap">
+      <h2>Quiénes Somos</h2>
+      <p class="lead">Somos un grupo de jóvenes con perfiles diferentes y un objetivo común: aprender haciendo. Aquí puedes contar cómo nació Nela Company, qué os une y hacia dónde vais.</p>
+      <div class="foto" style="aspect-ratio:16/6">Espacio para el equipo<br>(añade aquí vuestras fotos y nombres cuando quieras)</div>
+    </div>
+  </section>
+
+  <section id="proyectos" class="seccion">
+    <div class="wrap">
+      <h2>Proyectos</h2>
+      <p class="lead">Algunas de las iniciativas en las que hemos trabajado. Sustituye estos ejemplos por los vuestros.</p>
+      <div class="rejilla">
+        <article class="item"><div class="foto">Foto del proyecto</div><div class="txt"><h3>Proyecto 1</h3><p>Breve descripción: qué problema resolvía, con quién lo hicisteis y qué resultado tuvo.</p></div></article>
+        <article class="item"><div class="foto">Foto del proyecto</div><div class="txt"><h3>Proyecto 2</h3><p>Breve descripción: qué problema resolvía, con quién lo hicisteis y qué resultado tuvo.</p></div></article>
+        <article class="item"><div class="foto">Foto del proyecto</div><div class="txt"><h3>Proyecto 3</h3><p>Breve descripción: qué problema resolvía, con quién lo hicisteis y qué resultado tuvo.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experiencias" class="seccion">
+    <div class="wrap">
+      <h2>Experiencias</h2>
+      <p class="lead">Viajes, visitas y encuentros que nos han hecho crecer.</p>
+      <div class="rejilla">
+        <article class="item"><div class="foto">Foto del viaje</div><div class="txt"><h3>Destino 1</h3><p>Qué visitasteis, a quién conocisteis y qué os llevasteis de vuelta.</p></div></article>
+        <article class="item"><div class="foto">Foto del viaje</div><div class="txt"><h3>Destino 2</h3><p>Qué visitasteis, a quién conocisteis y qué os llevasteis de vuelta.</p></div></article>
+        <article class="item"><div class="foto">Foto del viaje</div><div class="txt"><h3>Destino 3</h3><p>Qué visitasteis, a quién conocisteis y qué os llevasteis de vuelta.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="seccion">
+    <div class="wrap contacto">
+      <div>
+        <h2>Contacto</h2>
+        <p class="lead">¿Tienes una idea o quieres colaborar con nosotros? Escríbenos.</p>
+        <form onsubmit="event.preventDefault();this.querySelector('.ok').hidden=false;this.reset();">
+          <label>Nombre<input name="nombre" required autocomplete="name"></label>
+          <label>Email<input name="email" type="email" required autocomplete="email"></label>
+          <label>Mensaje<textarea name="mensaje" rows="5" required></textarea></label>
+          <button class="enviar" type="submit">Enviar</button>
+          <p class="ok" hidden role="status">¡Gracias! (Este formulario es de muestra: conéctalo a tu email o servicio de formularios.)</p>
+        </form>
+      </div>
+      <div class="datos">
+        <h3>Nela Company</h3>
+        <p>Email: hola@tudominio.com</p>
+        <p>Ciudad, País</p>
+        <p>Instagram: @nelacompany</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <ul>
+      <li><a href="#">Política de Cookies</a></li>
+      <li><a href="#">Política de Privacidad</a></li>
+      <li><a href="#">Aviso Legal</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <small>© 2026 Nela Company</small>
+  </div>
+</footer>
+
+<script>
+  const btn=document.querySelector('.menu-btn'),menu=document.getElementById('menu');
+  btn.addEventListener('click',()=>{const a=menu.classList.toggle('abierto');btn.setAttribute('aria-expanded',a);});
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('abierto');btn.setAttribute('aria-expanded',false);}));
+</script>
+</body>
+</html>
