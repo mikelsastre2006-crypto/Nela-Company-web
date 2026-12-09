@@ -31,11 +31,9 @@
   /* Cabecera */
   header{background:var(--negro);color:#fff;position:sticky;top:0;z-index:10}
   .barra{display:flex;align-items:center;justify-content:space-between;height:80px}
-  .logo{display:flex;align-items:flex-end;text-decoration:none;color:#efe9e1;line-height:1}
-  .logo .n{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:50px;margin-right:-2px;position:relative;top:4px}
-  .logo .resto{display:flex;flex-direction:column;align-items:flex-start;padding-bottom:6px}
-  .logo .ela{font-family:'Montserrat',sans-serif;font-weight:300;font-size:17px;letter-spacing:.42em}
-  .logo .company{font-family:'Montserrat',sans-serif;font-weight:300;font-size:7.5px;letter-spacing:.62em;margin-top:4px;opacity:.8}
+  .logo{display:flex;align-items:center;text-decoration:none;line-height:1}
+  .logo img{height:50px;width:auto;display:block}
+  @media (max-width:899px){.logo img{height:42px}}
   nav ul{list-style:none;display:flex;gap:34px;margin:0;padding:0}
   nav a{text-decoration:none;font-size:16px;opacity:.92}
   nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline;text-underline-offset:6px}
@@ -130,7 +128,7 @@
 
 <header>
   <div class="wrap barra">
-    <a class="logo" href="index.html#inicio" aria-label="Nela Company, inicio"><span class="n">N</span><span class="resto"><span class="ela">ELA</span><span class="company">COMPANY</span></span></a>
+    <a class="logo" href="index.html#inicio" aria-label="Nela Company, inicio"><img src="img/logo-nela.png" alt="" width="489" height="160"></a>
     <nav aria-label="Principal">
       <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú" data-i18n-aria="aria.menu">☰</button>
       <ul id="menu">
