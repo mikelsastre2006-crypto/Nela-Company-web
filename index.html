@@ -97,6 +97,8 @@
   .equipo{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:22px 14px}
   .miembro{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
   .avatar{width:96px;height:96px;border-radius:50%;background:var(--verde);color:#f2f2ea;display:flex;align-items:center;justify-content:center;font:600 28px 'Montserrat',sans-serif;letter-spacing:.04em}
+  .avatar.con-foto{overflow:hidden;background:var(--verde-osc)}
+  .avatar img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
   .nombre{font:600 15px 'Montserrat',sans-serif;color:var(--titulo);line-height:1.3}
   form{display:grid;gap:16px;max-width:620px}
   label{font-weight:600;font-size:15px;display:grid;gap:6px}
@@ -230,13 +232,13 @@
       <h2 data-i18n="quienes.t">Quiénes Somos</h2>
       <p class="lead" data-i18n="quienes.p">Somos un grupo de jóvenes con perfiles diferentes y un objetivo común: aprender haciendo.</p>
       <ul class="equipo">
-        <li class="miembro"><span class="avatar" aria-hidden="true">MS</span><span class="nombre">Mikel Sastre</span></li>
+        <li class="miembro"><span class="avatar con-foto"><img src="img/equipo/mikel-sastre.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="nombre">Mikel Sastre</span></li>
         <li class="miembro"><span class="avatar" aria-hidden="true">EL</span><span class="nombre">Eider Laraudogoitia</span></li>
-        <li class="miembro"><span class="avatar" aria-hidden="true">AM</span><span class="nombre">Ane Marcos</span></li>
-        <li class="miembro"><span class="avatar" aria-hidden="true">HC</span><span class="nombre">Henar Coro</span></li>
-        <li class="miembro"><span class="avatar" aria-hidden="true">BA</span><span class="nombre">Beñat Arrieta</span></li>
-        <li class="miembro"><span class="avatar" aria-hidden="true">LC</span><span class="nombre">Lola Crespo</span></li>
-        <li class="miembro"><span class="avatar" aria-hidden="true">DE</span><span class="nombre">Daniel Echevarría</span></li>
+        <li class="miembro"><span class="avatar con-foto"><img src="img/equipo/ane-marcos.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="nombre">Ane Marcos</span></li>
+        <li class="miembro"><span class="avatar con-foto"><img src="img/equipo/henar-coro.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="nombre">Henar Coro</span></li>
+        <li class="miembro"><span class="avatar con-foto"><img src="img/equipo/benat-arrieta.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="nombre">Beñat Arrieta</span></li>
+        <li class="miembro"><span class="avatar con-foto"><img src="img/equipo/lola-crespo.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="nombre">Lola Crespo</span></li>
+        <li class="miembro"><span class="avatar con-foto"><img src="img/equipo/daniel-echevarria.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"></span><span class="nombre">Daniel Echevarría</span></li>
         <li class="miembro"><span class="avatar" aria-hidden="true">UD</span><span class="nombre">Unax Delgado</span></li>
         <li class="miembro"><span class="avatar" aria-hidden="true">ML</span><span class="nombre">Mikel Lasagabaster</span></li>
         <li class="miembro"><span class="avatar" aria-hidden="true">NC</span><span class="nombre">Nerea Cámara</span></li>
